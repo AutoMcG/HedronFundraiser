@@ -1,0 +1,249 @@
+:root {
+  color-scheme: light;
+  --bg: #f4efe4;
+  --bg-accent: #e7d8b5;
+  --surface: rgba(255, 252, 245, 0.88);
+  --surface-strong: #fffaf0;
+  --text: #1f1d1a;
+  --muted: #6d665c;
+  --line: rgba(53, 41, 24, 0.12);
+  --primary: #9a3412;
+  --primary-deep: #7c2d12;
+  --secondary: #164e63;
+  --shadow: 0 24px 60px rgba(52, 39, 19, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top, rgba(255, 255, 255, 0.6), transparent 32%),
+    linear-gradient(180deg, var(--bg) 0%, #efe4cf 45%, #ead8be 100%);
+}
+
+.page-shell {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 24px 0 48px;
+}
+
+.hero,
+.panel,
+.item-card,
+.footer {
+  backdrop-filter: blur(10px);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: 28px;
+  padding: 56px;
+  margin-top: 24px;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: auto -80px -120px auto;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(22, 78, 99, 0.18), rgba(22, 78, 99, 0));
+}
+
+.eyebrow,
+.section-label,
+.card-tag {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.eyebrow,
+.section-label {
+  color: var(--secondary);
+}
+
+.hero h1,
+.section-heading h2,
+.status-panel h2 {
+  margin: 0;
+  line-height: 0.95;
+}
+
+.hero h1 {
+  max-width: 9ch;
+  font-size: clamp(3rem, 8vw, 5.8rem);
+  margin-top: 12px;
+}
+
+.hero-copy {
+  max-width: 58ch;
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: var(--muted);
+  margin: 24px 0 0;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 32px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 20px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: transform 140ms ease, background-color 140ms ease, color 140ms ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.button.primary {
+  color: #fff9f2;
+  background: linear-gradient(135deg, var(--primary), var(--primary-deep));
+}
+
+.button.secondary {
+  color: var(--secondary);
+  background: rgba(22, 78, 99, 0.08);
+}
+
+.panel {
+  border-radius: 24px;
+  padding: 28px;
+  margin-top: 28px;
+}
+
+.status-panel {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: 1.3fr 1fr;
+}
+
+.status-panel p,
+.section-heading p,
+.item-card p,
+.footer p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.status-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+}
+
+.status-grid div {
+  border-radius: 18px;
+  padding: 18px;
+  background: var(--surface-strong);
+  border: 1px solid rgba(53, 41, 24, 0.08);
+}
+
+.status-grid dt {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--secondary);
+}
+
+.status-grid dd {
+  margin: 10px 0 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.items-section {
+  margin-top: 40px;
+}
+
+.section-heading {
+  margin-bottom: 20px;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.item-card {
+  border-radius: 22px;
+  padding: 24px;
+  min-height: 220px;
+}
+
+.card-tag {
+  color: var(--primary);
+}
+
+.item-card h3 {
+  margin: 14px 0 10px;
+  font-size: 1.4rem;
+}
+
+.footer {
+  border-radius: 20px;
+  padding: 20px 24px;
+  margin-top: 36px;
+}
+
+@media (max-width: 860px) {
+  .hero {
+    padding: 36px 24px;
+  }
+
+  .status-panel,
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .page-shell {
+    width: min(100% - 20px, 1120px);
+  }
+
+  .hero-copy {
+    font-size: 1rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .button {
+    width: 100%;
+  }
+
+  .status-grid {
+    grid-template-columns: 1fr;
+  }
+}
