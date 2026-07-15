@@ -66,14 +66,14 @@ window.fundraiserItems = [
     title: "32GB (16x2) DDR5 RAM - Trident Z5",
     value: "$500",
     comments: "",
-    image: "",
+    image: "images/rams.jpg",
     imageAlt: "Trident Z5 DDR5 memory kit"
   },
   {
     title: "Nintendo Switch Lite + Charger + Pokemon Carrying Case",
     value: "$100",
     comments: "Mint condition, barely used, will be factory reset.",
-    image: "",
+    image: "images/switch.jpg",
     imageAlt: "Nintendo Switch Lite with charger and case"
   },
   {

@@ -1,12 +1,21 @@
 const itemGrid = document.getElementById("item-grid");
+
+function buildPlaceholderTitle(title) {
+  return title
+    .split(/\s+/)
+    .slice(0, 4)
+    .join(" ");
+}
+
 function createCard(item, index) {
   const imagePath = item.image || `images/item-${String(index + 1).padStart(2, "0")}.jpg`;
+  const placeholderTitle = buildPlaceholderTitle(item.title);
   const photoMarkup = item.image
     ? `<img src="${imagePath}" alt="${item.imageAlt || `Fundraiser item ${index + 1}`}" loading="lazy">`
     : `<div class="photo-placeholder">
-         <span class="photo-placeholder-kicker">Photo slot</span>
-         <strong>Add ${imagePath}</strong>
-         <span>Drop the image into the images folder, then set the image field in items.js.</span>
+         <span class="photo-placeholder-kicker">Donated item</span>
+         <strong class="photo-placeholder-title">${placeholderTitle}</strong>
+         <span class="photo-placeholder-subtitle">${item.title}</span>
        </div>`;
 
   const commentsMarkup = item.comments
