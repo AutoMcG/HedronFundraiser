@@ -1,5 +1,12 @@
 window.fundraiserItems = [
   {
+    title: "Direct Donation - Support Hedron Hackerspace",
+    value: "Any amount is appreciated",
+    comments: "This is a direct donation option (not an auction item). Scan the QR code to contribute instantly to the fundraiser through PayPal and help support Hedron Hackerspace programs, tools, and events.",
+    image: "https://api.qrserver.com/v1/create-qr-code/?size=700x700&data=https%3A%2F%2Fwww.paypal.com%2Fbiz%2Ffund%3Fid%3D5DN2LXUAM638Q",
+    imageAlt: "QR code for direct donation to Hedron Hackerspace"
+  },
+  {
     title: "Pilot Brawndo in a Fight!",
     value: "???$",
     comments: "ARE YOU READY TO MUTILATE SOME THIRST??! BRAWNDO IS READY!\r\nThere will be 4 Brawndos available to pilot for some destructive fun! Bouts are 3 minutes each, if they last that long before a KO! Fights are predicted to start running at around 4:30.",
