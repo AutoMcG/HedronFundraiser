@@ -1,9 +1,23 @@
 window.fundraiserItems = [
   {
+    title: "Pilot Brawndo in a Fight!",
+    value: "???$",
+    comments: "ARE YOU READY TO MUTILATE SOME THIRST??! BRAWNDO IS READY!\r\nThere will be 4 Brawndos available to pilot for some destructive fun! Bouts are 3 minutes each... if they last that long before a KO! Fights are predicted to start running at around 4:30.",
+    image: "images/brawndo.jpg",
+    imageAlt: "Time to mutilate some Thirst"
+  },
+  {
+    title: "Bot Wreck-It Time",
+    value: "???$",
+    comments: "We will have bots available to take some rage out on old tech trash. Each ticket purchased gives you 5 minutes to wreak havoc on old TV's, computer towers, printers, etc etc...",
+    image: "images/wreck-it.jpg",
+    imageAlt: "Bot Wreck-It Time"
+  },
+  {
     title: "WisMesh Pocket v2 + Other Meshtastic modules",
     value: "$90 for the Pocket v2 alone, $65 for the rpi 2040-zeros+2x MakerFocus ESP32 LoRa v3s + Waveshare Core1262",
     comments: "Will be in a printed Gridfinity box, no special handling",
-    image: "",
+    image: "images/wismesh.jpg",
     imageAlt: "WisMesh Pocket v2 and Meshtastic modules"
   },
   {
@@ -45,7 +59,7 @@ window.fundraiserItems = [
     title: "Hand Forged Candle Snuffer",
     value: "$70",
     comments: "Yes",
-    image: "",
+    image: "images/snuffer.png",
     imageAlt: "Hand forged candle snuffer"
   },
   {
@@ -66,14 +80,14 @@ window.fundraiserItems = [
     title: "Xreal one pro glasses and beam pro",
     value: "$400",
     comments: "If you want to demonstrate the devices abilities it would be ideal to wipe the beam after the demonstration",
-    image: "",
+    image: "images/xreal.jpg",
     imageAlt: "Xreal One Pro glasses and Beam Pro"
   },
   {
     title: "Hand Forged, Tentacle-Inspired Bottle Opener",
     value: "$60",
     comments: "",
-    image: "",
+    image: "images/tentacle.jpg",
     imageAlt: "Hand forged bottle opener"
   },
   {
